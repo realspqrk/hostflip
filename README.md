@@ -23,6 +23,8 @@ A local alternative to Logitech Flow for MX Keys, MX Mechanical, MX Master and a
 > **Not affiliated with Logitech or Logi.** Hostflip is an independent project, not made, endorsed or supported by Logitech.<br>
 > **100% free and open source (MIT). No support, no warranty, no liability.** Use at your own risk.
 
+<p align="center"><img src="docs/images/hero.svg" width="100%" alt="One tap. The mouse follows: pressing Easy-Switch key 3 on the keyboard moves the mouse to channel 3 too."></p>
+
 Runs next to Logi Options+ and Solaar. No cloud, no account, no telemetry; the only network traffic is the update check against GitHub Releases (Windows, macOS).
 
 ## Install
