@@ -1,4 +1,12 @@
+<div align="center">
+
+<img src="packaging/icon/hostflip-256.png" width="104" alt="Hostflip icon">
+
 # Hostflip
+
+### Press Easy-Switch on your Logitech keyboard. The mouse follows to the same computer.
+
+A local alternative to Logitech Flow for MX Keys, MX Mechanical, MX Master and any Logitech device with Easy-Switch,<br>on a Logi Bolt or Unifying receiver. Windows · macOS · Linux.
 
 [![License: MIT](https://img.shields.io/github/license/realspqrk/hostflip)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/realspqrk/hostflip)](https://github.com/realspqrk/hostflip/releases/latest)
@@ -7,11 +15,15 @@
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-blue)](https://github.com/realspqrk/hostflip/releases/latest)
 [![Sponsor](https://img.shields.io/badge/sponsor-a%20beer-ea4aaa)](#support)
 
-Press Easy-Switch on a Logitech MX keyboard. The mouse follows to the same computer.
+**[Download](#install)** · [How it works](#how-it-works) · [Troubleshooting](#troubleshooting)
 
-Hostflip is independent and not affiliated with or endorsed by Logitech.
+</div>
 
-A local alternative to Logitech Flow for MX Keys, MX Mechanical, MX Master and any Logitech device with Easy-Switch (CHANGE_HOST), on Logi Bolt or a Unifying receiver. Windows, macOS and Linux (Omarchy and Arch first). Runs next to Logi Options+ and Solaar. No cloud, no account, no telemetry; the only network traffic is the update check against GitHub Releases (Windows, macOS).
+> [!WARNING]
+> **Not affiliated with Logitech or Logi.** Hostflip is an independent project, not made, endorsed or supported by Logitech.<br>
+> **100% free and open source (MIT). No support, no warranty, no liability.** Use at your own risk.
+
+Runs next to Logi Options+ and Solaar. No cloud, no account, no telemetry; the only network traffic is the update check against GitHub Releases (Windows, macOS).
 
 ## Install
 
@@ -174,7 +186,7 @@ On the computer you are leaving:
 2. `hostflip status` shows the agent running, one keyboard, and the mouse online.
 3. **Open log**. Look for `switch to` lines and their result.
 4. Check channel order, or the `[[map]]` entry.
-5. Open an issue at <https://github.com/realspqrk/hostflip/issues> with the `hostflip status` output and the log lines around the switch.
+5. Found a bug? Open an issue at <https://github.com/realspqrk/hostflip/issues> (no support or response time promised) with the `hostflip status` output and the log lines around the switch.
 
 `hostflip probe` is an active diagnostic (it arms keyboard reporting). Use it for bug reports only.
 
@@ -198,7 +210,7 @@ Hostflip saves you a reach for the mouse button, many times a day. Building and 
 
 ## License
 
-[MIT](LICENSE). Made by [Gerhard Petermeir, SPQRK Web Solutions](https://github.com/realspqrk).
+[MIT](LICENSE). Made by [Gerhard Petermeir, SPQRK IT-Services](https://github.com/realspqrk).
 
 Logitech, Logi, MX, Easy-Switch, Logi Bolt and Options+ are trademarks of Logitech. Hostflip is independent and not affiliated with or endorsed by Logitech.
 
