@@ -42,6 +42,7 @@ Source of truth for traps that cost time. Check before protocol, probe or packag
 
 - macOS App Nap (2026-11-30, signed `Hostflip.app`, `LSUIElement`, launched via `open`): the agent's settle timer fired only after the owner clicked on the Mac, so the keyboard linked up 6 times in 64 s without an inventory and its event 0 was not decoded. Headless `run` from a shell never showed it. Fix: `NSProcessInfo beginActivityWithOptions:reason:` (`UserInitiatedAllowingIdleSystemSleep | LatencyCritical`), token held for the process lifetime (`appnap.rs`), plus the persisted identification cache.
 - macOS Bolt (2026-11-30, Options+ running): event 0 `[1,2]` (ch2→ch3) at 30.669, our setCurrentHost same ms, keyboard down 30.706, mouse down 31.408, no ack (mouse leaves before acking). Receiver path needs no Input Monitoring. **All three OSes verified on Bolt.**
+- Follow latency on 0.1.0 (2026-11-30, 15 switches over 3 hosts, all Ok): 12 acked or left in 18–50 ms. The slow ones were the first switch after the mouse sat untouched: link up 11 s → 909 ms, 20 s → 2981 ms (no ack, link-down just inside the 3 s window), 56 s → 1065 ms; quick repeats (1–3 s) took 20–150 ms. Likely the idle mouse polls its radio less often (unconfirmed).
 
 ## Probing traps
 - `pkill -f <name>` from a Bash tool call matches the tool's own shell command line and kills it (exit 144). Use `pgrep -f 'python -I akey'` / kill by PID.

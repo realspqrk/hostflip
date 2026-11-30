@@ -19,6 +19,7 @@ Out-of-scope side tasks, one line each.
 - Update test 0.1.0 -> next release (playbooks/release.md section 10): needs an owner tray click ("Update to vX") on the test install; do it with the next real change, not a README-only release.
 - About is a submenu (version, "Not affiliated with Logitech", repo link) because the ksni backend has no dialog; native About panel on macOS/Windows if wanted.
 - "Last switch" menu line shows channel and outcome only (no local time without a tz crate).
+- Idle-mouse latency (known.md "Follow latency"): one departure took 2981 ms against the 3 s success window, so a slower one would show "timed out" although the mouse moved. Confirm with 1 min idle vs. moving-mouse switches, then widen the window (TDD, Codex review).
 - A second launch from the GUI (Windows Run key, double-click) exits 3 silently; consider a message box or a "already running" notification.
 - AUR `hostflip-bin`: deferred (no AUR account); the GitHub tarball is the Linux channel. If it comes: a packaged `/usr/lib/systemd/user` unit vs the per-user unit `autostart enable` writes.
 - Linux tray without an SNI watcher (non-SNI desktops): no automatic fallback to headless; document `hostflip run`.
