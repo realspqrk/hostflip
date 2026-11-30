@@ -77,7 +77,7 @@ The tarball holds `hostflip-X.Y.Z/` with `hostflip`, `install.sh`, `70-hostflip.
    scripts/windows-vm.sh stage
    ```
 3. Start the VM: `$VM up` (owner approves polkit unless the rule is installed), then `$VM wait-runner`. Keep the RDP window open.
-4. **Owner:** in the RDP session, open PowerShell and run `az login` (once per signing session). Check from Omarchy:
+4. Check the Azure signing login (it persists in the VM and refreshes itself; only if this check fails, the owner runs `az login` in PowerShell in the RDP session):
    ```bash
    $VM run 'az account get-access-token --resource https://codesigning.azure.net --query expiresOn -o tsv'
    ```

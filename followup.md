@@ -16,7 +16,7 @@ Out-of-scope side tasks, one line each.
 - setCurrentHost ack is matched on devnum + feature + fn + swid only (the PoC ack's params are all zero, no echo to check); one write in flight per follower makes that unambiguous except for an ack arriving after its 3 s window, which is attributed to the next write. Check on hardware whether the ack echoes a non-zero target (ch2/ch3 capture).
 - Hotplug paths need hardware runs: receiver replug on Linux (udev group 2), Windows (Col01/Col02 arrive separately), macOS (IOHIDManager callbacks without IOHIDManagerOpen).
 - Linux "permission denied" state: point to `70-hostflip.rules` / `./install.sh` in the tray text (the rule itself ships in the tarball since 0.1.0).
-- Update test 0.1.0 -> next release (playbooks/release.md section 10): needs the owner for `az login` in the VM and a tray click ("Update to vX"); do it with the next real change, not a README-only release.
+- Update test 0.1.0 -> next release (playbooks/release.md section 10): needs an owner tray click ("Update to vX") on the test install; do it with the next real change, not a README-only release.
 - About is a submenu (version, "Not affiliated with Logitech", repo link) because the ksni backend has no dialog; native About panel on macOS/Windows if wanted.
 - "Last switch" menu line shows channel and outcome only (no local time without a tz crate).
 - A second launch from the GUI (Windows Run key, double-click) exits 3 silently; consider a message box or a "already running" notification.
