@@ -1,0 +1,39 @@
+input monitoring: granted
+L0: Bolt receiver 046D:C548 "USB Receiver" serial=-
+  handle 0: iface 2 usages [FF00/0001 FF00/0002] path DevSrvsID:4294970487
+  opened shared; short reports -> handle 0, long -> handle 0
+L0:1: paired "MX MCHNCL" wpid B366 keyboard serial 91AC364B; online, HID++ 4.5
+  name "MX Mechanical" kind=keyboard (0)
+  features: DEVICE_FW_VERSION(0x0003)=2 v4 DEVICE_NAME(0x0005)=3 v0 CHANGE_HOST(0x1814)=9 v2 HOSTS_INFO(0x1815)=10 v2 REPROG_CONTROLS_V4(0x1B04)=8 v5
+  current host: 2 of 3 (1-based)
+  change-host capabilities 0x01: announces host change (event 0) = yes
+  host names: 1="JARVIS" 2="Mac mini" 3="omarchy"
+  keys: 41 controls; analytics-capable: [00C7 00C8 00E2 00E3 0103 0108 010A 011C 00E4 00E5 00E6 00E7 00E8 00E9 010B 010C 010D 010E 010F 0110 0111 0112 0113 0114 0115 011E 0116 0117 0118 0119 011A 011B 000A 006E 00D4 006F 00D1 00D2 00D3 00DE]
+    cid 0x00D4 task 0x00B1 flags 0x0434 [analytics,divertable,reprogrammable,nonstandard]
+    cid 0x00D1 task 0x00AE flags 0x0404 [analytics,nonstandard]
+    cid 0x00D2 task 0x00AF flags 0x0404 [analytics,nonstandard]
+    cid 0x00D3 task 0x00B0 flags 0x0404 [analytics,nonstandard]
+    cid 0x00DE task 0x0062 flags 0x0400 [analytics]
+  role: keyboard (Easy-Switch source; trigger: CHANGE_HOST event)
+L0:2: paired "MX Master 3S" wpid B034 mouse serial CF92191C; online, HID++ 4.5
+  name "MX Master 3S" kind=mouse (3)
+  features: DEVICE_FW_VERSION(0x0003)=2 v4 DEVICE_NAME(0x0005)=3 v0 CHANGE_HOST(0x1814)=10 v1 HOSTS_INFO(0x1815)=11 v2 REPROG_CONTROLS_V4(0x1B04)=9 v5
+  current host: 2 of 3 (1-based)
+  change-host v1: no getCapabilities (announce unknown)
+  host names: 1="JARVIS" 2="Mac mini" 3="omarchy"
+  keys: 8 controls; analytics-capable: [0050 0051 0052 0053 0056 00C3 00C4]
+    cid 0x00D7 task 0x00B4 flags 0x03A0 [raw_xy,virtual,divertable]
+  role: follower
+L0:3: empty (HID++1.0 error 0x08 (unknown device))
+L0:4: empty (HID++1.0 error 0x08 (unknown device))
+L0:5: empty (HID++1.0 error 0x08 (unknown device))
+L0:6: empty (HID++1.0 error 0x08 (unknown device))
+swid 0xC; 1 link(s) open
+    4.500 -- L0:1: announces host change (x1814 caps bit 0): analytics not armed
+listening 300s (Ctrl-C to stop), follow=true, followers: [L0:2]
+   30.669 RX 11 01 09 00 01 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00  CHANGE_HOST event L0:1 (MX Mechanical) from ch2 to ch3
+   30.669 TX 11 02 0a 1c 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  follow (CHANGE_HOST event on L0:1): L0:2 setCurrentHost(ch3)
+   33.670 -- follow: L0:2 timeout after 3001 ms
+   30.706 RX 10 01 41 10 41 66 b3  CONNECTION L0:1 link=DOWN kind=1 wpid=B366 proto=0x10
+   31.383 RX 11 02 0a 2b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  idx 10 fn 2 [solaar]
+   31.408 RX 10 02 41 10 42 34 b0  CONNECTION L0:2 link=DOWN kind=2 wpid=B034 proto=0x10

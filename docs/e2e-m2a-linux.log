@@ -1,0 +1,40 @@
+2026-11-30T08:49:30.812Z INFO  hostflip 0.1.0 starting; log /tmp/e2e-linux.log; config none; 0 slot map(s)
+2026-11-30T08:49:30.821Z INFO  L0: Bolt receiver 046D:C548 opened
+2026-11-30T08:49:30.821Z INFO  status: state: discovering; followers []
+2026-11-30T08:49:30.848Z INFO  L0:1: link down
+2026-11-30T08:49:30.849Z INFO  L0:2: link down
+2026-11-30T08:49:30.850Z INFO  L0: receiver setup: notification flags 0x000900 already set; arrivals requested
+2026-11-30T08:49:32.393Z INFO  status: state: waiting for keyboard; followers []
+2026-11-30T08:56:19.979Z INFO  L0:2 "?": link up (connection 1)
+2026-11-30T08:56:19.979Z INFO  status: state: discovering; followers []
+2026-11-30T08:56:21.222Z INFO  L0:1 "?": link up (connection 1)
+2026-11-30T08:56:22.602Z INFO  L0:2 "MX Mechanical": keyboard (leader), host 3 of 3, CHANGE_HOST v2 announce=yes
+2026-11-30T08:56:22.602Z INFO  status: state: discovering; keyboard "MX Mechanical"; followers []
+2026-11-30T08:56:22.700Z INFO  L0:1 "MX Master 3S": follower, host 3 of 3
+2026-11-30T08:56:22.700Z INFO  status: state: discovering; keyboard "MX Mechanical"; followers [MX Master 3S]
+2026-11-30T08:56:22.752Z INFO  L0:2 "MX Mechanical": analytics armed (verified)
+2026-11-30T08:56:22.752Z INFO  status: state: ready; keyboard "MX Mechanical"; followers [MX Master 3S]
+2026-11-30T08:56:32.727Z INFO  L0:2 "MX Mechanical": CHANGE_HOST event 0: ch3 -> ch1
+2026-11-30T08:56:32.727Z INFO  switch to ch1 (CHANGE_HOST event on L0:2 "MX Mechanical"): following
+2026-11-30T08:56:32.727Z INFO  L0:1 "MX Master 3S": setCurrentHost(ch1) [11 01 0a 1c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+2026-11-30T08:56:32.764Z INFO  L0:2 "MX Mechanical": link down
+2026-11-30T08:56:32.764Z INFO  status: state: waiting for keyboard; followers [MX Master 3S]
+2026-11-30T08:56:33.313Z INFO  L0:1 "MX Master 3S": ack after 585 ms
+2026-11-30T08:56:33.313Z INFO  switch to ch1 (CHANGE_HOST event): Ok: L0:1 "MX Master 3S" -> ch1 acked after 585 ms
+2026-11-30T08:56:33.313Z INFO  status: state: waiting for keyboard; followers [MX Master 3S]; last switch to ch1: Ok (L0:1 "MX Master 3S" -> ch1 acked after 585 ms)
+2026-11-30T08:56:33.331Z INFO  L0:1 "MX Master 3S": link down
+2026-11-30T08:56:33.331Z INFO  status: state: waiting for keyboard; followers []; last switch to ch1: Ok (L0:1 "MX Master 3S" -> ch1 acked after 585 ms)
+2026-11-30T08:56:40.937Z INFO  L0:2 "MX Mechanical": link up (connection 2)
+2026-11-30T08:56:40.937Z INFO  status: state: ready; keyboard "MX Mechanical"; followers []; last switch to ch1: Ok (L0:1 "MX Master 3S" -> ch1 acked after 585 ms)
+2026-11-30T08:56:42.180Z INFO  L0:1 "MX Master 3S": link up (connection 2)
+2026-11-30T08:56:42.180Z INFO  status: state: ready; keyboard "MX Mechanical"; followers [MX Master 3S]; last switch to ch1: Ok (L0:1 "MX Master 3S" -> ch1 acked after 585 ms)
+2026-11-30T08:56:42.555Z INFO  L0:2 "MX Mechanical": keyboard (leader), host 3 of 3, CHANGE_HOST v2 announce=yes
+2026-11-30T08:56:43.793Z INFO  L0:1 "MX Master 3S": follower, host 3 of 3
+2026-11-30T08:56:59.025Z INFO  L0:2 "MX Mechanical": CHANGE_HOST event 0: ch3 -> ch1
+2026-11-30T08:56:59.025Z INFO  switch to ch1 (CHANGE_HOST event on L0:2 "MX Mechanical"): following
+2026-11-30T08:56:59.025Z INFO  L0:1 "MX Master 3S": setCurrentHost(ch1) [11 01 0a 1c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+2026-11-30T08:56:59.063Z INFO  L0:2 "MX Mechanical": link down
+2026-11-30T08:56:59.063Z INFO  status: state: waiting for keyboard; followers [MX Master 3S]; last switch to ch1: Ok (L0:1 "MX Master 3S" -> ch1 acked after 585 ms)
+2026-11-30T08:56:59.465Z INFO  L0:1 "MX Master 3S": link down
+2026-11-30T08:56:59.465Z INFO  switch to ch1 (CHANGE_HOST event): Ok: L0:1 "MX Master 3S" -> ch1 left after 439 ms
+2026-11-30T08:56:59.465Z INFO  status: state: waiting for keyboard; followers []; last switch to ch1: Ok (L0:1 "MX Master 3S" -> ch1 left after 439 ms)

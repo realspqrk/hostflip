@@ -1,0 +1,8 @@
+# Hostflip: let the logged-in user open Logitech HID++ devices (receivers over
+# USB, keyboards and mice over Bluetooth). The same access Solaar grants.
+# Any process of that user can then send HID++ commands to these devices.
+ACTION=="remove", GOTO="hostflip_end"
+SUBSYSTEM!="hidraw", GOTO="hostflip_end"
+ATTRS{idVendor}=="046d", TAG+="uaccess"
+KERNELS=="0005:046D:*", TAG+="uaccess"
+LABEL="hostflip_end"
