@@ -1,6 +1,6 @@
 # Hostflip architecture (v0.1 draft, for review)
 
-Press Easy-Switch on a Logitech keyboard; every other Logitech device on this host follows to the same computer. Windows, macOS, Linux (Omarchy first). Bolt, Unifying, Bluetooth LE. Coexists with Logi Options+ and Solaar. No network.
+Press Easy-Switch on a Logitech keyboard; every other Logitech device on this host follows to the same computer. Windows, macOS, Linux (Omarchy first). Bolt, Unifying, Bluetooth LE. Coexists with Logi Options+ and Solaar. No network apart from the update check (GitHub Releases, Windows and macOS).
 
 Evidence: [`known.md`](../known.md) (verified on our hardware), [`research/prior-art.md`](research/prior-art.md), [`research/stack-and-release.md`](research/stack-and-release.md).
 

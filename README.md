@@ -11,7 +11,7 @@ Press Easy-Switch on a Logitech MX keyboard. The mouse follows to the same compu
 
 Hostflip is independent and not affiliated with or endorsed by Logitech.
 
-A local alternative to Logitech Flow for MX Keys, MX Mechanical, MX Master and any Logitech device with Easy-Switch (CHANGE_HOST), on Logi Bolt or a Unifying receiver. Windows, macOS and Linux (Omarchy and Arch first). Runs next to Logi Options+ and Solaar. No network, no cloud, no account, no telemetry.
+A local alternative to Logitech Flow for MX Keys, MX Mechanical, MX Master and any Logitech device with Easy-Switch (CHANGE_HOST), on Logi Bolt or a Unifying receiver. Windows, macOS and Linux (Omarchy and Arch first). Runs next to Logi Options+ and Solaar. No cloud, no account, no telemetry; the only network traffic is the update check against GitHub Releases (Windows, macOS).
 
 ## Install
 
