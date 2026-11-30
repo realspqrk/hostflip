@@ -6,7 +6,7 @@
 
 ### Press Easy-Switch on your Logitech keyboard. The mouse follows to the same computer.
 
-A local alternative to Logitech Flow for MX Keys, MX Mechanical, MX Master and any Logitech device with Easy-Switch,<br>on a Logi Bolt or Unifying receiver. Windows · macOS · Linux.
+A local alternative to Logitech Flow for MX Keys, MX Mechanical, MX Master and any Logitech device with Easy-Switch, on a Logi Bolt or Unifying receiver. Windows · macOS · Linux.
 
 [![License: MIT](https://img.shields.io/github/license/realspqrk/hostflip)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/realspqrk/hostflip)](https://github.com/realspqrk/hostflip/releases/latest)
